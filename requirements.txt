@@ -1,0 +1,20 @@
+# ─────────────────────────────────────────────
+# Actividad 2 - TSP con D-Wave
+# Algoritmos Cuánticos - UNIR
+# ─────────────────────────────────────────────
+
+# Núcleo D-Wave Ocean SDK
+dwave-ocean-sdk>=6.0.0
+
+# Submódulos principales (incluidos en ocean-sdk, listados explícitamente)
+dwave-system>=1.20.0          # DWaveSampler, EmbeddingComposite
+dwave-neal>=0.6.0             # SimulatedAnnealingSampler (fallback local)
+dimod>=0.12.0                 # BinaryQuadraticModel, SampleSet
+dwave-cloud-client>=0.11.0    # Autenticación y acceso a la nube D-Wave
+
+# Computación numérica
+numpy>=1.24.0
+
+# Visualización (opcional, para graficar el grafo y la ruta)
+matplotlib>=3.7.0
+networkx>=3.1
